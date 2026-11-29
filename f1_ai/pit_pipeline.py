@@ -11,7 +11,10 @@ import pandas as pd
 import torch
 from torch import nn
 
-FEATURES = ('race_progress', 'position_fraction', 'previous_pits')
+if __package__:
+    from .pit_mlp import FEATURES, PitMLP
+else:  
+    from pit_mlp import FEATURES, PitMLP
 
 
 def encode(lap, total_laps, previous_position, previous_pits, field_size):
@@ -48,16 +51,6 @@ def load_silverstone(cache):
     session = fastf1.get_session(2019, 'British Grand Prix', 'R')
     session.load(telemetry=False, weather=False, messages=False)
     return historical_examples(session.laps, 'VER', 52, len(session.results))
-
-
-class PitMLP(nn.Module):
-    """Input (N, D), output (N,) logits. BCEWithLogitsLoss applies sigmoid internally."""
-    def __init__(self, input_dim=len(FEATURES), hidden_dim=8):
-        super().__init__()
-        self.layers = nn.Sequential(nn.Linear(input_dim, hidden_dim), nn.ReLU(), nn.Linear(hidden_dim, 1))
-
-    def forward(self, x):
-        return self.layers(x).squeeze(-1)
 
 
 def smoke_test():

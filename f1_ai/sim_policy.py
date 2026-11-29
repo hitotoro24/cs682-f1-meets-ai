@@ -24,6 +24,7 @@ CONFIG_DIR = SIM / "racesim" / "input" / "parameters"
 @dataclass(frozen=True)
 class DecisionState:
     lap: int                          # current lap
+    field_size: int                   # full starting field, including later retirements
     total_laps: int
     compound: str                     # TUM compound, e.g. "A3"
     tyre_age: float                   # degradation age
@@ -103,7 +104,7 @@ def run_policy(policy: Policy, driver: str = "VER", race: str = "Silverstone_201
         lap, total = s["cur_lap"], s["tot_no_laps"]
         ahead, behind = _gaps(i, s["positions_prevlap"], s["racetimes_prevlap"], s["bool_driving_prevlap"])
         state = DecisionState(
-            lap=lap, total_laps=total, compound=s["cur_compounds"][i],
+            lap=lap, total_laps=total, field_size=len(ids), compound=s["cur_compounds"][i],
             tyre_age=float(s["tire_ages"][i]), stops_so_far=int(s["no_past_tirechanges"][i]),
             position_prev_lap=int(s["positions_prevlap"][i]), gap_ahead_s=ahead, gap_behind_s=behind,
             fcy=s["fcy_types"][i], used_two_compounds=bool(s["used_2compounds"][i]),
