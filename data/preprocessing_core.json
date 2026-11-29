@@ -1,0 +1,30 @@
+{
+ "numeric": [
+  "progress",
+  "prev_pos_frac",
+  "prior_stops"
+ ],
+ "categorical": [],
+ "medians": {
+  "progress": 0.49295774647887325,
+  "prev_pos_frac": 0.1,
+  "prior_stops": 1.0
+ },
+ "missing_indicators": [],
+ "categories": {},
+ "input_order": [
+  "progress",
+  "prev_pos_frac",
+  "prior_stops"
+ ],
+ "mean": {
+  "progress": 0.49573788364429683,
+  "prev_pos_frac": 0.1453114331030508,
+  "prior_stops": 1.0908069229040234
+ },
+ "std": {
+  "progress": 0.28382666202727574,
+  "prev_pos_frac": 0.1514729483785833,
+  "prior_stops": 0.9323382780282758
+ }
+}

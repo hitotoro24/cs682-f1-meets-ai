@@ -1,0 +1,4 @@
+split,races,rows,pit_laps,prevalence
+train,78,4449,142,0.0319
+val,16,907,29,0.032
+test,17,955,25,0.0262
