@@ -1,0 +1,133 @@
+race_id,year,event,split,laps,pit_laps
+2019_01,2019,Australian Grand Prix,train,57,1
+2019_02,2019,Bahrain Grand Prix,train,56,2
+2019_03,2019,Chinese Grand Prix,train,55,2
+2019_04,2019,Azerbaijan Grand Prix,train,50,1
+2019_05,2019,Spanish Grand Prix,train,65,2
+2019_06,2019,Monaco Grand Prix,train,77,1
+2019_07,2019,Canadian Grand Prix,train,69,1
+2019_08,2019,French Grand Prix,train,52,1
+2019_09,2019,Austrian Grand Prix,train,70,1
+2019_10,2019,British Grand Prix,holdout,51,2
+2019_12,2019,Hungarian Grand Prix,train,69,2
+2019_14,2019,Italian Grand Prix,train,52,1
+2019_15,2019,Singapore Grand Prix,train,60,1
+2019_16,2019,Russian Grand Prix,train,52,1
+2019_17,2019,Japanese Grand Prix,train,13,0
+2019_18,2019,Mexican Grand Prix,train,70,1
+2019_19,2019,United States Grand Prix,train,55,2
+2019_20,2019,Brazilian Grand Prix,train,70,3
+2019_21,2019,Abu Dhabi Grand Prix,train,54,1
+2020_01,2020,Austrian Grand Prix,train,10,0
+2020_02,2020,Styrian Grand Prix,train,70,2
+2020_03,2020,Hungarian Grand Prix,train,69,2
+2020_04,2020,British Grand Prix,train,51,2
+2020_05,2020,70th Anniversary Grand Prix,train,51,2
+2020_06,2020,Spanish Grand Prix,train,65,2
+2020_07,2020,Belgian Grand Prix,train,43,1
+2020_08,2020,Italian Grand Prix,train,29,2
+2020_10,2020,Russian Grand Prix,train,52,1
+2020_11,2020,Eifel Grand Prix,train,59,2
+2020_12,2020,Portuguese Grand Prix,train,65,1
+2020_13,2020,Emilia Romagna Grand Prix,train,49,1
+2020_15,2020,Bahrain Grand Prix,train,56,3
+2020_17,2020,Abu Dhabi Grand Prix,train,54,1
+2021_01,2021,Bahrain Grand Prix,train,55,2
+2021_03,2021,Portuguese Grand Prix,train,65,4
+2021_04,2021,Spanish Grand Prix,train,65,2
+2021_05,2021,Monaco Grand Prix,train,77,1
+2021_06,2021,Azerbaijan Grand Prix,train,44,1
+2021_07,2021,French Grand Prix,train,52,2
+2021_08,2021,Styrian Grand Prix,train,70,1
+2021_09,2021,Austrian Grand Prix,train,70,2
+2021_13,2021,Dutch Grand Prix,train,71,2
+2021_14,2021,Italian Grand Prix,train,24,1
+2021_16,2021,Turkish Grand Prix,train,57,1
+2021_17,2021,United States Grand Prix,train,55,2
+2021_18,2021,Mexico City Grand Prix,train,70,1
+2021_19,2021,São Paulo Grand Prix,train,70,4
+2021_20,2021,Qatar Grand Prix,train,56,3
+2021_21,2021,Saudi Arabian Grand Prix,train,49,2
+2021_22,2021,Abu Dhabi Grand Prix,train,57,3
+2022_01,2022,Bahrain Grand Prix,train,53,3
+2022_02,2022,Saudi Arabian Grand Prix,train,49,1
+2022_03,2022,Australian Grand Prix,train,37,1
+2022_04,2022,Emilia Romagna Grand Prix,train,62,2
+2022_05,2022,Miami Grand Prix,train,56,1
+2022_06,2022,Spanish Grand Prix,train,65,3
+2022_08,2022,Azerbaijan Grand Prix,train,50,2
+2022_09,2022,Canadian Grand Prix,train,69,2
+2022_10,2022,British Grand Prix,train,51,3
+2022_11,2022,Austrian Grand Prix,train,70,3
+2022_12,2022,French Grand Prix,train,52,1
+2022_13,2022,Hungarian Grand Prix,train,69,2
+2022_14,2022,Belgian Grand Prix,train,43,2
+2022_15,2022,Dutch Grand Prix,train,71,4
+2022_16,2022,Italian Grand Prix,train,52,2
+2022_19,2022,United States Grand Prix,train,55,2
+2022_20,2022,Mexico City Grand Prix,train,70,1
+2022_21,2022,São Paulo Grand Prix,train,70,3
+2022_22,2022,Abu Dhabi Grand Prix,train,57,1
+2023_01,2023,Bahrain Grand Prix,train,56,2
+2023_02,2023,Saudi Arabian Grand Prix,train,49,1
+2023_03,2023,Australian Grand Prix,train,57,3
+2023_04,2023,Azerbaijan Grand Prix,train,50,1
+2023_05,2023,Miami Grand Prix,train,56,1
+2023_07,2023,Spanish Grand Prix,train,65,2
+2023_08,2023,Canadian Grand Prix,train,69,2
+2023_09,2023,Austrian Grand Prix,train,70,4
+2023_10,2023,British Grand Prix,train,51,1
+2023_11,2023,Hungarian Grand Prix,train,69,2
+2023_12,2023,Belgian Grand Prix,train,43,2
+2023_14,2023,Italian Grand Prix,train,50,1
+2023_15,2023,Singapore Grand Prix,train,61,1
+2023_16,2023,Japanese Grand Prix,train,52,2
+2023_17,2023,Qatar Grand Prix,train,56,3
+2023_18,2023,United States Grand Prix,train,55,2
+2023_19,2023,Mexico City Grand Prix,train,70,3
+2023_20,2023,São Paulo Grand Prix,train,70,3
+2023_21,2023,Las Vegas Grand Prix,train,49,2
+2023_22,2023,Abu Dhabi Grand Prix,train,57,2
+2024_01,2024,Bahrain Grand Prix,val,56,2
+2024_02,2024,Saudi Arabian Grand Prix,val,49,1
+2024_03,2024,Australian Grand Prix,val,2,0
+2024_04,2024,Japanese Grand Prix,val,52,2
+2024_05,2024,Chinese Grand Prix,val,55,2
+2024_06,2024,Miami Grand Prix,val,56,1
+2024_07,2024,Emilia Romagna Grand Prix,val,62,1
+2024_08,2024,Monaco Grand Prix,val,77,1
+2024_10,2024,Spanish Grand Prix,val,65,2
+2024_11,2024,Austrian Grand Prix,val,70,3
+2024_12,2024,British Grand Prix,val,51,2
+2024_13,2024,Hungarian Grand Prix,val,69,2
+2024_14,2024,Belgian Grand Prix,val,43,2
+2024_15,2024,Dutch Grand Prix,val,71,1
+2024_16,2024,Italian Grand Prix,val,52,2
+2024_17,2024,Azerbaijan Grand Prix,val,50,2
+2024_18,2024,Singapore Grand Prix,val,61,1
+2024_19,2024,United States Grand Prix,val,55,1
+2024_20,2024,Mexico City Grand Prix,val,70,1
+2024_22,2024,Las Vegas Grand Prix,val,49,2
+2024_23,2024,Qatar Grand Prix,val,56,3
+2024_24,2024,Abu Dhabi Grand Prix,val,57,1
+2025_01,2025,Australian Grand Prix,test,56,5
+2025_02,2025,Chinese Grand Prix,test,55,1
+2025_03,2025,Japanese Grand Prix,test,52,1
+2025_04,2025,Bahrain Grand Prix,test,56,2
+2025_05,2025,Saudi Arabian Grand Prix,test,49,1
+2025_06,2025,Miami Grand Prix,test,56,1
+2025_07,2025,Emilia Romagna Grand Prix,test,62,2
+2025_08,2025,Monaco Grand Prix,test,77,2
+2025_09,2025,Spanish Grand Prix,test,65,4
+2025_10,2025,Canadian Grand Prix,test,69,5
+2025_14,2025,Hungarian Grand Prix,test,69,2
+2025_15,2025,Dutch Grand Prix,test,71,2
+2025_16,2025,Italian Grand Prix,test,52,1
+2025_17,2025,Azerbaijan Grand Prix,test,50,1
+2025_18,2025,Singapore Grand Prix,test,61,1
+2025_19,2025,United States Grand Prix,test,55,1
+2025_20,2025,Mexico City Grand Prix,test,70,1
+2025_21,2025,São Paulo Grand Prix,test,70,3
+2025_22,2025,Las Vegas Grand Prix,test,49,1
+2025_23,2025,Qatar Grand Prix,test,56,2
+2025_24,2025,Abu Dhabi Grand Prix,test,57,1

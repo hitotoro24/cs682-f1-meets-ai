@@ -228,6 +228,8 @@ race-simulation/racesim/input/parameters/*_realstrat.ini
 race-simulation/racesim/output/
 # macOS
 .DS_Store
+# checkpoints
+checkpoints/
 
 # Local project experiment outputs and caches
 local_results/
