@@ -8,11 +8,11 @@
  ],
  "categorical": [],
  "medians": {
-  "progress": 0.49295774647887325,
+  "progress": 0.49056603773584906,
   "prev_pos_frac": 0.1,
   "prior_stops": 1.0,
-  "prev_lap_time_s": 88.902,
-  "prev_pace_delta_s": -0.5429999999999922
+  "prev_lap_time_s": 88.0355,
+  "prev_pace_delta_s": -0.5519999999999925
  },
  "missing_indicators": [],
  "categories": {},
@@ -24,17 +24,17 @@
   "prev_pace_delta_s"
  ],
  "mean": {
-  "progress": 0.49573788364429683,
-  "prev_pos_frac": 0.1453114331030508,
-  "prior_stops": 1.0908069229040234,
-  "prev_lap_time_s": 93.25345740615869,
-  "prev_pace_delta_s": 3.0187484828051243
+  "progress": 0.4926420378336685,
+  "prev_pos_frac": 0.13316861183711484,
+  "prior_stops": 1.0461049284578696,
+  "prev_lap_time_s": 93.37435174880764,
+  "prev_pace_delta_s": 3.4512120429252784
  },
  "std": {
-  "progress": 0.28382666202727574,
-  "prev_pos_frac": 0.1514729483785833,
-  "prior_stops": 0.9323382780282758,
-  "prev_lap_time_s": 78.31774757714687,
-  "prev_pace_delta_s": 53.6712558225068
+  "progress": 0.2834265484007252,
+  "prev_pos_frac": 0.13968918990920057,
+  "prior_stops": 0.9198076085164617,
+  "prev_lap_time_s": 68.13622257485478,
+  "prev_pace_delta_s": 52.5566523986327
  }
 }

@@ -6,7 +6,7 @@
  ],
  "categorical": [],
  "medians": {
-  "progress": 0.49295774647887325,
+  "progress": 0.49056603773584906,
   "prev_pos_frac": 0.1,
   "prior_stops": 1.0
  },
@@ -18,13 +18,13 @@
   "prior_stops"
  ],
  "mean": {
-  "progress": 0.49573788364429683,
-  "prev_pos_frac": 0.1453114331030508,
-  "prior_stops": 1.0908069229040234
+  "progress": 0.4926420378336685,
+  "prev_pos_frac": 0.13316861183711484,
+  "prior_stops": 1.0461049284578696
  },
  "std": {
-  "progress": 0.28382666202727574,
-  "prev_pos_frac": 0.1514729483785833,
-  "prior_stops": 0.9323382780282758
+  "progress": 0.2834265484007252,
+  "prev_pos_frac": 0.13968918990920057,
+  "prior_stops": 0.9198076085164617
  }
 }

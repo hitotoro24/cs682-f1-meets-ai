@@ -1,8 +1,8 @@
 {
  "requests": {
-  "calls": 275,
-  "rate_limit_waits": 16,
-  "waited_s": 4800
+  "calls": 88,
+  "rate_limit_waits": 3,
+  "waited_s": 900
  },
  "driver": "VER",
  "seasons": [
@@ -11,50 +11,73 @@
   2021,
   2022,
   2023,
-  2024
+  2024,
+  2025
  ],
  "source": "Jolpica-F1 via fastf1.ergast (no account)",
  "full_field": false,
  "fastf1": "3.9.2",
  "python": "3.12.10",
- "split_seed": 682,
+ "split": {
+  "train_years": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "val_years": [
+   2024
+  ],
+  "test_years": [
+   2025
+  ]
+ },
  "holdout": [
   "2019_10"
  ],
  "counts": [
   {
    "split": "train",
-   "races": 78,
-   "rows": 4449,
-   "pit_laps": 142,
-   "prevalence": 0.0319
+   "races": 88,
+   "rows": 5032,
+   "pit_laps": 159,
+   "prevalence": 0.0316
   },
   {
    "split": "val",
-   "races": 16,
-   "rows": 907,
-   "pit_laps": 29,
-   "prevalence": 0.032
+   "races": 22,
+   "rows": 1228,
+   "pit_laps": 35,
+   "prevalence": 0.0285
   },
   {
    "split": "test",
-   "races": 17,
-   "rows": 955,
-   "pit_laps": 25,
-   "prevalence": 0.0262
+   "races": 21,
+   "rows": 1257,
+   "pit_laps": 40,
+   "prevalence": 0.0318
+  },
+  {
+   "split": "holdout",
+   "races": 1,
+   "rows": 51,
+   "pit_laps": 2,
+   "prevalence": 0.0392
   }
  ],
  "audit": {
-  "pit_entries": 202,
+  "pit_entries": 242,
   "pits_per_race": {
    "0": 3,
-   "1": 41,
-   "2": 47,
-   "3": 13,
-   "4": 7
+   "1": 52,
+   "2": 53,
+   "3": 14,
+   "4": 8,
+   "5": 2
   },
   "dropped_rows": {
-   "lap1": 111
+   "lap1": 132
   },
   "dropped_pit_entries": {
    "lap1": 6
@@ -70,7 +93,10 @@
    "2022_15": 4,
    "2023_09": 4,
    "2023_20": 4,
-   "2024_03": 0
+   "2024_03": 0,
+   "2025_01": 5,
+   "2025_09": 4,
+   "2025_10": 5
   }
  },
  "load_log": {
@@ -185,7 +211,28 @@
    "2024_20",
    "2024_22",
    "2024_23",
-   "2024_24"
+   "2024_24",
+   "2025_01",
+   "2025_02",
+   "2025_03",
+   "2025_04",
+   "2025_05",
+   "2025_06",
+   "2025_07",
+   "2025_08",
+   "2025_09",
+   "2025_10",
+   "2025_14",
+   "2025_15",
+   "2025_16",
+   "2025_17",
+   "2025_18",
+   "2025_19",
+   "2025_20",
+   "2025_21",
+   "2025_22",
+   "2025_23",
+   "2025_24"
   ],
   "wet_skipped": [
    "2019_11 German Grand Prix",
@@ -200,20 +247,23 @@
    "2023_06 Monaco Grand Prix",
    "2023_13 Dutch Grand Prix",
    "2024_09 Canadian Grand Prix",
-   "2024_21 S\u00e3o Paulo Grand Prix"
+   "2024_21 S\u00e3o Paulo Grand Prix",
+   "2025_12 British Grand Prix",
+   "2025_13 Belgian Grand Prix"
   ],
   "no_driver": [],
   "errors": {
    "2019_13": "RuntimeError: no lap times published for this race",
    "2020_09": "RuntimeError: no lap times published for this race",
    "2020_16": "RuntimeError: no lap times published for this race",
-   "2021_10": "RuntimeError: no lap times published for this race"
+   "2021_10": "RuntimeError: no lap times published for this race",
+   "2025_11": "RuntimeError: no lap times published for this race"
   },
   "unmatched_pit_laps": {},
   "requests": {
-   "calls": 275,
-   "rate_limit_waits": 16,
-   "waited_s": 4800
+   "calls": 88,
+   "rate_limit_waits": 3,
+   "waited_s": 900
   }
  },
  "feature_sets": {
